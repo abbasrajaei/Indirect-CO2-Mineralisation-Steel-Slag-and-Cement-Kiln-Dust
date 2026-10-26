@@ -2,7 +2,12 @@
 
 *Selective calcium extraction, pH-swing purification, and calcium carbonate recovery*
 
-![Schematic diagram of the indirect CO₂ mineralisation process](process-flow.jpg)
+## Watch the project overview · 3:14
+
+[![Watch the project overview: indirect CO₂ mineralisation using steel slag and cement kiln dust](media/project-overview-thumbnail.jpg)](https://github.com/abbasrajaei/Indirect-CO2-Mineralisation-Steel-Slag-and-Cement-Kiln-Dust/blob/main/media/Indirect-CO2-Mineralisation.mp4)
+
+[Watch the video](https://github.com/abbasrajaei/Indirect-CO2-Mineralisation-Steel-Slag-and-Cement-Kiln-Dust/blob/main/media/Indirect-CO2-Mineralisation.mp4)
+
 
 ## Project overview
 
@@ -13,6 +18,8 @@ Mineral carbonation converts CO₂ into thermodynamically stable carbonates such
 This project developed an integrated indirect mineralisation process for steel slags and cement kiln dust. The work combined experimental design, selective calcium extraction, pH-swing purification, CO₂ absorption, carbonate precipitation, and product characterisation.
 
 > **Industrial waste → characterisation → DOE-based extraction → pH-swing purification → CO₂ capture → carbonate generation → CaCO₃ mineralisation → product evaluation**
+
+![Schematic diagram of the indirect CO₂ mineralisation process](process-flow.jpg)
 
 ## Research question
 
