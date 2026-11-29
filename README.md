@@ -51,7 +51,7 @@ XRF and XRD were used to determine bulk composition and crystalline phases. ICP-
 **BOF slag XRD characterisation**
 
 <p align="center">
-  <img src="figures/bof-slag-feedstock/BOF-slag-XRD-pattern.png" alt="X-ray diffraction pattern of BOF slag with phase identification" width="100%">
+  <img src="figures/bof-slag-feedstock/Picture1.png" alt="X-ray diffraction pattern of BOF slag with phase identification" width="100%">
 </p>
 <p align="center"><em>X-ray diffraction (XRD) pattern and phase identification for BOF slag.</em></p>
 
