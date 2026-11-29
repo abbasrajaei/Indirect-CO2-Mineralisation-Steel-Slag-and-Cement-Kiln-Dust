@@ -39,6 +39,22 @@ Five industrial residues were investigated: basic oxygen furnace slag, blast-fur
 
 XRF and XRD were used to determine bulk composition and crystalline phases. ICP-OES and SEM-EDS supported the evaluation of dissolved species, solid products, and local morphology.
 
+
+**BOF slag SEM images**
+
+<p align="center">
+  <img src="figures/bof-slag-feedstock/BOF-steel-slag-SEM-1.png" alt="Lower-magnification SEM image of BOF steel slag particles, with a 1.0 mm scale bar" width="48%">
+  <img src="figures/bof-slag-feedstock/BOF-steel-slag-SEM-2.png" alt="Higher-magnification SEM image of BOF steel slag particles, with a 300 μm scale bar" width="48%">
+</p>
+<p align="center"><em>Scanning electron microscopy (SEM) images of BOF steel slag at two magnifications.</em></p>
+
+**BOF slag XRD characterisation**
+
+<p align="center">
+  <img src="figures/bof-slag-feedstock/BOF-slag-XRD-pattern.png" alt="X-ray diffraction pattern of BOF slag with phase identification" width="100%">
+</p>
+<p align="center"><em>X-ray diffraction (XRD) pattern and phase identification for BOF slag.</em></p>
+
 ### WP2: DOE-based calcium extraction
 
 1. A factorial design of experiments (DOE) was used to examine how operating parameters and their potential interactions affected calcium extraction from three steel-industry feedstocks: basic oxygen furnace (BOF) slag, ladle slag, and blast-furnace (BF) slag. The leaching agents comprised three inorganic acids-hydrochloric acid (HCl), nitric acid (HNO₃), and sulfuric acid (H₂SO₄)-along with the organic acid acetic acid (CH₃COOH) and the ammonium-salt extractant ammonium chloride (NH₄Cl). Each agent was tested at different concentrations to assess the effects of reagent chemistry and concentration on calcium recovery and extraction selectivity. The main experimental factors were feedstock type (A), leaching-agent type (B), and leaching-agent concentration (C), with reaction temperature (D) and reaction time (E) included where varied.
